@@ -7,7 +7,7 @@ import math
 import numpy as np
 import os
 import re
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 
 def array_split(arr, chunks):
